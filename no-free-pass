@@ -1,0 +1,4 @@
+#!/usr/bin/env python3
+from no_free_pass.cli import main
+
+raise SystemExit(main())

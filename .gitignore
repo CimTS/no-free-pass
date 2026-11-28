@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+
+# local tooling and coverage
+.coverage
+htmlcov/
+.mypy_cache/
+.tox/
